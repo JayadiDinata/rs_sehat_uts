@@ -1,0 +1,130 @@
+   body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFDFC;
+            color: #1b1b18;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            max-width: 960px;
+            width: 90%;
+        }
+
+        @media (min-width: 1024px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+
+        .left-section {
+            flex: 1;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .left-section h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .left-section p {
+            color: #6b6b6b;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .btn-login {
+            border: 2px solid #f53003;
+            color: #f53003;
+        }
+
+        .btn-login:hover {
+            background-color: #f53003;
+            color: white;
+        }
+
+        .btn-register {
+            border: 2px solid #ddd;
+            color: #1b1b18;
+        }
+
+        .btn-register:hover {
+            border-color: #f53003;
+            color: #f53003;
+        }
+
+        .btn-dashboard {
+            background-color: #f53003;
+            color: white;
+        }
+
+        .btn-dashboard:hover {
+            background-color: #d12b00;
+        }
+
+        .right-section {
+            flex: 1;
+            background-color: #fff2f2;
+            background-image: url('https://i.pinimg.com/736x/5f/bb/39/5fbb39d65893645d1e7070f47abcc333.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 300px;
+            position: relative;
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(0, 0, 0, 0.3));
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid #f53003;
+        }
+
+        @media (max-width: 768px) {
+            .left-section {
+                text-align: center;
+                align-items: center;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .right-section {
+                height: 240px;
+            }
+        }
